@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="100%" height="110" role="img" aria-label="Featured Training Arcs // Active Missions">
+  <defs>
+    <!-- SSB Blue to Kaioken Crimson Aura Gradient -->
+    <linearGradient id="kaiokenAura" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF">
+        <animate attributeName="stop-color" values="#00E5FF;#FF1E42;#00B4D8;#00E5FF" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#FF1E42">
+        <animate attributeName="stop-color" values="#FF1E42;#00E5FF;#FF1E42;#FF1E42" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#00B4D8">
+        <animate attributeName="stop-color" values="#00B4D8;#00E5FF;#FF1E42;#00B4D8" dur="4s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Background Subtle Energy Radial -->
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#132238" stop-opacity="0.9">
+        <animate attributeName="stop-color" values="#132238;#260d18;#0f1f33;#132238" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="1" />
+    </radialGradient>
+
+    <!-- Energy Sweep Gradient -->
+    <linearGradient id="energyPulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0" />
+      <stop offset="45%" stop-color="#00E5FF" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#FF1E42" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#FF1E42" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Neon Glow Filter -->
+    <filter id="neonGlow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur">
+        <animate attributeName="stdDeviation" values="2.5;5;2.5" dur="2.6s" repeatCount="indefinite" />
+      </feGaussianBlur>
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Dark Card Base -->
+  <rect x="4" y="4" width="892" height="102" rx="14" fill="url(#bgGlow)" />
+
+  <!-- Outer Glowing Aura Border -->
+  <rect x="4" y="4" width="892" height="102" rx="14" fill="none" stroke="url(#kaiokenAura)" stroke-width="2.5" filter="url(#neonGlow)">
+    <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="2.6s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Inner Subtle Tech Frame -->
+  <rect x="12" y="12" width="876" height="86" rx="10" fill="none" stroke="#00E5FF" stroke-width="0.75" stroke-opacity="0.25" stroke-dasharray="10 6">
+    <animate attributeName="stroke-dashoffset" values="0;32" dur="3s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Animated Power Pulse Bars (Top & Bottom) -->
+  <rect x="40" y="12" width="180" height="2" rx="1" fill="url(#energyPulse)">
+    <animate attributeName="x" values="20;680;20" dur="3.6s" repeatCount="indefinite" />
+  </rect>
+  <rect x="680" y="96" width="180" height="2" rx="1" fill="url(#energyPulse)">
+    <animate attributeName="x" values="680;20;680" dur="3.6s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Left & Right Pulsing Energy Nodes -->
+  <circle cx="34" cy="55" r="5" fill="#00E5FF" filter="url(#neonGlow)">
+    <animate attributeName="r" values="4;7;4" dur="1.8s" repeatCount="indefinite" />
+    <animate attributeName="fill" values="#00E5FF;#FF1E42;#00E5FF" dur="3.6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="866" cy="55" r="5" fill="#FF1E42" filter="url(#neonGlow)">
+    <animate attributeName="r" values="4;7;4" dur="1.8s" repeatCount="indefinite" />
+    <animate attributeName="fill" values="#FF1E42;#00E5FF;#FF1E42" dur="3.6s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Subtle Aura Underline -->
+  <line x1="170" y1="80" x2="730" y2="80" stroke="url(#kaiokenAura)" stroke-width="2" stroke-linecap="round" opacity="0.85">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite" />
+  </line>
+
+  <!-- Title Text -->
+  <text x="450" y="50" text-anchor="middle" font-family="'Segoe UI', Consolas, ui-monospace, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="3" fill="#F0FBFF" filter="url(#neonGlow)">
+    FEATURED TRAINING ARCS // ACTIVE MISSIONS
+    <animate attributeName="opacity" values="0.88;1;0.88" dur="2.6s" repeatCount="indefinite" />
+  </text>
+
+  <!-- Sub-label -->
+  <text x="450" y="71" text-anchor="middle" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600" letter-spacing="2.5" fill="#00E5FF">
+    [ SSB BLUE x KAIOKEN CRIMSON // PRODUCTION BUILDS ]
+    <animate attributeName="fill" values="#00E5FF;#FF1E42;#00E5FF" dur="4s" repeatCount="indefinite" />
+  </text>
+</svg>

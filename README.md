@@ -1,6 +1,6 @@
 <!-- Super Saiyan Blue Kaioken Animated Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050a18,30:00b4d8,68:ff1e42,100:5c0011&height=260&section=header&text=ISHANT%20%7C%20SSB%20KAIOKEN&fontSize=52&fontColor=f0fbff&stroke=00e5ff&strokeWidth=2&animation=twinkling&fontAlignY=38&desc=Super%20Saiyan%20Blue%20Kaioken%20x20%20%E2%9A%A1%20Full-Stack%2C%20Android%20%26%20Game%20Dev&descSize=18&descAlignY=63" width="100%" alt="Super Saiyan Blue Kaioken Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?color=0:00B4D8,50:0d1117,100:FF1E42&type=waving&height=220&section=header&text=ISHANT%20%7C%20SAIYAN%20DEV&fontColor=00E5FF&fontSize=55&animation=twinkling&desc=Super%20Saiyan%20Blue%20Kaioken%20x20%20%E2%9A%A1%20Full-Stack%2C%20Android%20%26%20Game%20Dev&descSize=18&descAlignY=62" width="100%" alt="Super Saiyan Blue Kaioken Header Banner" />
 </div>
 
 <!-- Scouter-Style Animated Typing SVG -->
@@ -39,10 +39,17 @@
 
 ## 🔥 Featured Training Arcs (Projects)
 
+<div align="center">
+  <img src="./assets/training-arcs-banner.svg" width="100%" alt="Featured Training Arcs // Active Missions" />
+</div>
+
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3>📚 <a href="https://github.com/Ishant51-UI/MangaHub">Manga Hub</a></h3>
+      <p>
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&duration=2600&pause=1000&color=FF1E42&background=0D111700&vCenter=true&width=370&height=24&lines=%E2%97%8F+STATUS%3A+DEPLOYED+%2F%2F+KAIOKEN+MODE;%E2%9A%A1+FULL-STACK+NODE+%2B+MYSQL+%2B+CLERK" alt="Manga Hub Status" />
+      </p>
       <p>Full-stack manga reader platform built with a custom Clerk auth modal, RESTful backend, and responsive dark UI.</p>
       <p>
         <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=00E5FF" alt="Node.js" />
@@ -53,6 +60,9 @@
     </td>
     <td width="50%" valign="top">
       <h3>☀️ Solar Detector</h3>
+      <p>
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&duration=2600&pause=1000&color=00E5FF&background=0D111700&vCenter=true&width=370&height=24&lines=%E2%97%8F+STATUS%3A+ACTIVE+%2F%2F+SSB+TFLITE+ENGINE;%E2%9A%A1+AI+ROOFTOP+SOLAR+IRRADIANCE+APP" alt="Solar Detector Status" />
+      </p>
       <p>Native Java Android app paired with a Python TensorFlow/LiteRT (TFLite) rooftop solar irradiance predictor, MapLibre &amp; ArcGIS integration.</p>
       <p>
         <img src="https://img.shields.io/badge/Java_Android-0d1117?style=flat-square&logo=android&logoColor=00E5FF" alt="Java Android" />
@@ -64,6 +74,9 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🧩 Unity Word Puzzle Game</h3>
+      <p>
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&duration=2600&pause=1000&color=FF1E42&background=0D111700&vCenter=true&width=370&height=24&lines=%E2%97%8F+STATUS%3A+LIVE+%2F%2F+KAIOKEN+2D+ENGINE;%E2%9A%A1+INTERACTIVE+C%23+WORD+UNSCRAMBLER" alt="Unity Word Puzzle Status" />
+      </p>
       <p>Interactive C# word-unscrambling game engineered in Unity Engine with responsive puzzle progression and clean 2D mechanics.</p>
       <p>
         <img src="https://img.shields.io/badge/C%23-0d1117?style=flat-square&logo=dotnet&logoColor=FF1E42" alt="C#" />
@@ -73,6 +86,9 @@
     </td>
     <td width="50%" valign="top">
       <h3>📱 QR &amp; Barcode Scanner / Math Riddle</h3>
+      <p>
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&duration=2600&pause=1000&color=00E5FF&background=0D111700&vCenter=true&width=370&height=24&lines=%E2%97%8F+STATUS%3A+SHIPPED+%2F%2F+ANDROID+NATIVE;%E2%9A%A1+REALTIME+SCANNING+%26+ALGO+PUZZLES" alt="QR Scanner and Math Riddle Status" />
+      </p>
       <p>Native Java Android utility and algorithmic puzzle apps featuring fast camera scanning and logic-driven challenge flows.</p>
       <p>
         <img src="https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=FF1E42" alt="Java" />
@@ -89,13 +105,31 @@
 
 ## 🏆 Unlocked Forms (Certifications & Education)
 
-<div align="center">
-
-![NVIDIA AI for All Certified](https://img.shields.io/badge/NVIDIA-AI_for_All_Certified-00B4D8?style=flat-square&logo=nvidia&logoColor=FFFFFF&labelColor=FF1E42)
-![IBM Cloud Computing Practitioner](https://img.shields.io/badge/IBM-Cloud_Computing_Practitioner-FF1E42?style=flat-square&logoColor=FFFFFF&labelColor=00B4D8)
-![B.Tech CSE (2023-2027)](https://img.shields.io/badge/%F0%9F%8E%93_B.Tech_CSE-2023%E2%80%932027-00B4D8?style=flat-square&labelColor=FF1E42)
-
-</div>
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h4>⚡ NVIDIA AI for All</h4>
+      <p>Certified in Applied AI &amp; ML Foundations</p>
+      <p>
+        <img src="https://img.shields.io/badge/NVIDIA-CERTIFIED-00B4D8?style=flat-square&logo=nvidia&logoColor=FFFFFF&labelColor=FF1E42" alt="NVIDIA AI for All Certified" />
+      </p>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h4>☁️ IBM Cloud Practitioner</h4>
+      <p>Certified in Cloud Architecture, Watson AI &amp; Linux</p>
+      <p>
+        <img src="https://img.shields.io/badge/IBM_CLOUD-CERTIFIED-FF1E42?style=flat-square&logoColor=FFFFFF&labelColor=00B4D8" alt="IBM Cloud Practitioner Certified" />
+      </p>
+    </td>
+    <td width="34%" valign="top" align="center">
+      <h4>🎓 B.Tech Computer Science</h4>
+      <p>AKTU (2023–2027) &bull; Full-Stack, Android &amp; Unity</p>
+      <p>
+        <img src="https://img.shields.io/badge/CSE_2023--2027-ACTIVE_ARC-00B4D8?style=flat-square&labelColor=FF1E42" alt="B.Tech Computer Science AKTU" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -132,5 +166,5 @@
 
 <!-- Footer Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5c0011,32:ff1e42,70:00b4d8,100:050a18&height=120&section=footer" width="100%" alt="Super Saiyan Blue Kaioken Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?color=0:FF1E42,50:0d1117,100:00B4D8&type=waving&height=120&section=footer" width="100%" alt="Super Saiyan Blue Kaioken Footer Wave" />
 </div>
