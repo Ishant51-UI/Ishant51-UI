@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1200 260" role="img" aria-label="ISHANT | SAIYAN DEV - Super Saiyan Blue Kaioken x20">
+  <defs>
+    <!-- Animated SSB Blue to Kaioken Crimson Gradient -->
+    <linearGradient id="ssbKaiokenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00B4D8">
+        <animate attributeName="stop-color" values="#00B4D8;#00E5FF;#FF1E42;#00B4D8" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#00E5FF">
+        <animate attributeName="stop-color" values="#00E5FF;#FF1E42;#00B4D8;#00E5FF" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#FF1E42">
+        <animate attributeName="stop-color" values="#FF1E42;#00B4D8;#00E5FF;#FF1E42" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Soft Aura Gradient Fill for Waves -->
+    <linearGradient id="waveFill1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00B4D8" stop-opacity="0.45">
+        <animate attributeName="stop-color" values="#00B4D8;#00E5FF;#FF1E42;#00B4D8" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="55%" stop-color="#0d1117" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FF1E42" stop-opacity="0.5">
+        <animate attributeName="stop-color" values="#FF1E42;#00E5FF;#00B4D8;#FF1E42" dur="7s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="waveFill2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF1E42" stop-opacity="0.35">
+        <animate attributeName="stop-color" values="#FF1E42;#00B4D8;#FF1E42" dur="5.5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.35">
+        <animate attributeName="stop-color" values="#00E5FF;#FF1E42;#00E5FF" dur="5.5s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Ambient Radial Aura -->
+    <radialGradient id="centerAura" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#00B4D8" stop-opacity="0.18">
+        <animate attributeName="stop-color" values="#00B4D8;#FF1E42;#00E5FF;#00B4D8" dur="5s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="60%" stop-color="#FF1E42" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Dual Cyan / Crimson Glow Drop-Shadow Filter -->
+    <filter id="kaiokenTextGlow" x="-15%" y="-30%" width="130%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="blurA" />
+      <feFlood flood-color="#00E5FF" flood-opacity="0.85" result="cyanFlood" />
+      <feComposite in="cyanFlood" in2="blurA" operator="in" result="cyanGlow" />
+      <feOffset dx="-2" dy="0" in="cyanGlow" result="cyanShadow" />
+
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="blurB" />
+      <feFlood flood-color="#FF1E42" flood-opacity="0.75" result="crimsonFlood" />
+      <feComposite in="crimsonFlood" in2="blurB" operator="in" result="crimsonGlow" />
+      <feOffset dx="2" dy="2" in="crimsonGlow" result="crimsonShadow" />
+
+      <feMerge>
+        <feMergeNode in="crimsonShadow" />
+        <feMergeNode in="cyanShadow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Soft Line Glow -->
+    <filter id="lineGlow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="1200" height="260" rx="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Base Dark Background -->
+    <rect x="0" y="0" width="1200" height="260" fill="#0d1117" />
+
+    <!-- Ambient Pulsing Aura -->
+    <rect x="0" y="0" width="1200" height="260" fill="url(#centerAura)">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="3.5s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Animated Upper Energy Wave -->
+    <path fill="url(#waveFill1)" d="M0,0 L1200,0 L1200,105 Q900,165 600,110 T0,120 Z">
+      <animate attributeName="d"
+        values="M0,0 L1200,0 L1200,105 Q900,165 600,110 T0,120 Z;
+                M0,0 L1200,0 L1200,125 Q900,80 600,130 T0,95 Z;
+                M0,0 L1200,0 L1200,105 Q900,165 600,110 T0,120 Z"
+        dur="6s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Animated Lower Energy Wave -->
+    <path fill="url(#waveFill2)" d="M0,260 L1200,260 L1200,175 Q900,220 600,180 T0,195 Z">
+      <animate attributeName="d"
+        values="M0,260 L1200,260 L1200,175 Q900,220 600,180 T0,195 Z;
+                M0,260 L1200,260 L1200,200 Q900,155 600,205 T0,170 Z;
+                M0,260 L1200,260 L1200,175 Q900,220 600,180 T0,195 Z"
+        dur="5s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Glowing Energy Crest Line -->
+    <path fill="none" stroke="url(#ssbKaiokenGrad)" stroke-width="2.5" filter="url(#lineGlow)"
+      d="M0,210 Q300,170 600,210 T1200,195">
+      <animate attributeName="d"
+        values="M0,210 Q300,170 600,210 T1200,195;
+                M0,195 Q300,235 600,190 T1200,215;
+                M0,210 Q300,170 600,210 T1200,195"
+        dur="5s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Rising Kaioken Aura Sparks -->
+    <circle cx="140" cy="210" r="3" fill="#00E5FF" filter="url(#lineGlow)">
+      <animate attributeName="cy" values="235;45;235" dur="4.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.9;0" dur="4.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="280" cy="220" r="2.5" fill="#FF1E42" filter="url(#lineGlow)">
+      <animate attributeName="cy" values="240;55;240" dur="3.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.85;0" dur="3.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="920" cy="215" r="2.5" fill="#00E5FF" filter="url(#lineGlow)">
+      <animate attributeName="cy" values="240;50;240" dur="3.9s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.85;0" dur="3.9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1060" cy="225" r="3" fill="#FF1E42" filter="url(#lineGlow)">
+      <animate attributeName="cy" values="245;40;245" dur="4.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.9;0" dur="4.5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Crisp Centered Title -->
+    <text x="600" y="118" text-anchor="middle"
+      font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif"
+      font-size="56" font-weight="900" letter-spacing="4" fill="#F0FBFF"
+      filter="url(#kaiokenTextGlow)">
+      ISHANT | SAIYAN DEV
+    </text>
+
+    <!-- Glowing Underline Accent -->
+    <rect x="370" y="136" width="460" height="3" rx="1.5" fill="url(#ssbKaiokenGrad)" filter="url(#lineGlow)">
+      <animate attributeName="width" values="400;520;400" dur="3.2s" repeatCount="indefinite" />
+      <animate attributeName="x" values="400;340;400" dur="3.2s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Subtitle -->
+    <text x="600" y="172" text-anchor="middle"
+      font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif"
+      font-size="20" font-weight="600" letter-spacing="1.2" fill="#E2F8FF">
+      Super Saiyan Blue Kaioken x20 ⚡ Full-Stack, Android &amp; Game Dev
+      <animate attributeName="fill" values="#E2F8FF;#00E5FF;#FFE5EA;#E2F8FF" dur="6s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <!-- Glowing Outer Frame -->
+  <rect x="2" y="2" width="1196" height="256" rx="15" fill="none" stroke="url(#ssbKaiokenGrad)" stroke-width="2" opacity="0.85">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite" />
+  </rect>
+</svg>

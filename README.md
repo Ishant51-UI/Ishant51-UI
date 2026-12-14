@@ -1,6 +1,6 @@
 <!-- Super Saiyan Blue Kaioken Animated Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?color=0:00B4D8,50:0d1117,100:FF1E42&type=waving&height=220&section=header&text=ISHANT%20%7C%20SAIYAN%20DEV&fontColor=00E5FF&fontSize=55&animation=twinkling&desc=Super%20Saiyan%20Blue%20Kaioken%20x20%20%E2%9A%A1%20Full-Stack%2C%20Android%20%26%20Game%20Dev&descSize=18&descAlignY=62" width="100%" alt="Super Saiyan Blue Kaioken Header Banner" />
+  <img src="./assets/header-banner.svg" width="100%" alt="ISHANT | SAIYAN DEV - Super Saiyan Blue Kaioken x20" />
 </div>
 
 <!-- Scouter-Style Animated Typing SVG -->
@@ -166,5 +166,5 @@
 
 <!-- Footer Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?color=0:FF1E42,50:0d1117,100:00B4D8&type=waving&height=120&section=footer" width="100%" alt="Super Saiyan Blue Kaioken Footer Wave" />
+  <img src="./assets/footer-banner.svg" width="100%" alt="Super Saiyan Blue Kaioken Footer Wave" />
 </div>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1200 120" role="img" aria-label="Super Saiyan Blue Kaioken Footer Wave">
+  <defs>
+    <!-- Animated Crimson to Electric Blue Gradient -->
+    <linearGradient id="footerKaiokenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF1E42">
+        <animate attributeName="stop-color" values="#FF1E42;#00E5FF;#00B4D8;#FF1E42" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#00B4D8">
+        <animate attributeName="stop-color" values="#00B4D8;#FF1E42;#00E5FF;#00B4D8" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#00E5FF">
+        <animate attributeName="stop-color" values="#00E5FF;#00B4D8;#FF1E42;#00E5FF" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="footerWaveFill1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF1E42" stop-opacity="0.55">
+        <animate attributeName="stop-color" values="#FF1E42;#00B4D8;#FF1E42" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#0d1117" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.55">
+        <animate attributeName="stop-color" values="#00E5FF;#FF1E42;#00E5FF" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="footerWaveFill2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00B4D8" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#FF1E42" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.45" />
+    </linearGradient>
+
+    <filter id="footerGlow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="120" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="1200" height="120" fill="#0d1117" />
+
+    <!-- Primary Animated Wave -->
+    <path fill="url(#footerWaveFill1)" d="M0,120 L1200,120 L1200,45 Q900,10 600,55 T0,40 Z">
+      <animate attributeName="d"
+        values="M0,120 L1200,120 L1200,45 Q900,10 600,55 T0,40 Z;
+                M0,120 L1200,120 L1200,60 Q900,90 600,35 T0,60 Z;
+                M0,120 L1200,120 L1200,45 Q900,10 600,55 T0,40 Z"
+        dur="5.5s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Secondary Counter-Wave -->
+    <path fill="url(#footerWaveFill2)" d="M0,120 L1200,120 L1200,72 Q900,98 600,68 T0,80 Z">
+      <animate attributeName="d"
+        values="M0,120 L1200,120 L1200,72 Q900,98 600,68 T0,80 Z;
+                M0,120 L1200,120 L1200,55 Q900,30 600,82 T0,58 Z;
+                M0,120 L1200,120 L1200,72 Q900,98 600,68 T0,80 Z"
+        dur="4.5s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Glowing Energy Crest -->
+    <path fill="none" stroke="url(#footerKaiokenGrad)" stroke-width="2.5" filter="url(#footerGlow)"
+      d="M0,40 Q300,85 600,55 T1200,45">
+      <animate attributeName="d"
+        values="M0,40 Q300,85 600,55 T1200,45;
+                M0,60 Q300,15 600,35 T1200,60;
+                M0,40 Q300,85 600,55 T1200,45"
+        dur="5.5s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="116" rx="11" fill="none" stroke="url(#footerKaiokenGrad)" stroke-width="1.5" opacity="0.8" />
+</svg>
